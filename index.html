@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shoe Store</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="products.js" defer></script>
+</head>
+<body>
+  <h1>Shoe Store</h1>
+
+  <div class="top-controls">
+    <label for="rating">Rating:</label>
+    <select id="rating" onchange="update()">
+      <option value="1">1 and up</option>
+      <option value="2">2 and up</option>
+      <option value="3">3 and up</option>
+      <option value="4">4 and up</option>
+    </select>
+
+    <label for="price">Price:</label>
+    <select id="price" onchange="update()">
+      <option value="10000">All</option>
+      <option value="100">under $100</option>
+      <option value="50">under $50</option>
+      <option value="25">under $25</option>
+    </select>
+
+    <label for="sortBy">Sort By:</label>
+    <select id="sortBy" onchange="update()">
+      <option value="default">Default</option>
+      <option value="priceLowHigh">Price Low to High</option>
+      <option value="priceHighLow">Price High to Low</option>
+      <option value="ratingHighLow">Rating High to Low</option>
+      <option value="ratingThenCheapest">Rating then Cheapest</option>
+      <option value="nameAZ">Name A-Z</option>
+      <option value="brandAZ">Brand A-Z</option>
+    </select>
+
+    <label>
+      <input type="checkbox" id="showImages" checked onchange="update()" />
+      Images
+    </label>
+
+    <label>
+      <input type="checkbox" id="showBorder" onchange="update()" />
+      Border
+    </label>
+  </div>
+
+  <h3>Cart Cost: $<span id="cartCost">0.00</span></h3>
+
+  <div id="checkboxes">
+    <input type="checkbox" onchange="check('Adidas')" checked id="adidas" />
+    <label for="adidas">Adidas</label><br>
+
+    <input type="checkbox" onchange="check('Crocs')" checked id="crocs" />
+    <label for="crocs">Crocs</label><br>
+
+    <input type="checkbox" onchange="check('Nike')" checked id="nike" />
+    <label for="nike">Nike</label><br>
+
+    <input type="checkbox" onchange="check('Puma')" checked id="puma" />
+    <label for="puma">Puma</label><br>
+
+    <input type="checkbox" onchange="check('Under Armour')" checked id="under" />
+    <label for="under">Under Armour</label><br>
+  </div>
+
+  <div id="main"></div>
+</body>
+</html>
